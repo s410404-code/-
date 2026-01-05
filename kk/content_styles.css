@@ -1,0 +1,77 @@
+/* content_styles.css: 供 species.html, food.html, diseases.html, about.html 共同使用 */
+body {
+    font-family: 'Arial', 'Microsoft YaHei', sans-serif;
+    line-height: 1.8; /* 內容頁面可以更寬鬆一點 */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* 較中性的背景色 */
+    color: #222;
+}
+
+header {
+    background-color: #007bff; /* 藍色標題背景 */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 0;
+    font-size: 2.2em;
+}
+
+nav {
+    background-color: #0056b3; /* 較深的藍色導航背景 */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #0099e6; /* 較亮的藍色 */
+}
+
+main {
+    padding: 30px;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* 添加一點陰影 */
+}
+
+article {
+    border-left: 5px solid #ff9900; /* 橙色的重點邊框 */
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #ff9900; /* 橙色的二級標題 */
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+    color: #444;
+    margin-top: 20px;
+}
